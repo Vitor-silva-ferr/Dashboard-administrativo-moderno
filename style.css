@@ -1,0 +1,672 @@
+* {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+body {
+    --text: #FFFFFF;
+    --accent: #3B82F6;
+    --black: #000;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f5f5;
+}
+
+#wrapper {
+    display: flex;
+}
+
+#left {
+    background-color: var(--text);
+    width: 25%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0px 10px 10px 0px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+#button-action {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+}
+
+#button-action h1 {
+    font-size: 25px;
+}
+
+.fa-border-all {
+    color: var(--accent);
+    margin-right: 10px;
+}
+
+#recolher {
+    padding: 10px;
+    font-size: 20px;
+    width: 50px;
+    height: 50px;
+    margin-left: 20px;
+    border-radius: 50%;
+    text-align: center;
+    cursor: pointer;
+}
+
+#recolher:hover {
+    transform: scale(1.1);
+}
+
+#div-m {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#div-s {
+    background-color: #ddd;
+    width: 90%;
+    height: 1px;
+    margin-bottom: 20px;
+}
+
+#info-user {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#info-user img {
+    height: 60px;
+    width: 60px;
+    margin-right: 20px;
+    border: 1px solid var(--accent);
+    border-radius: 100%;
+}
+
+#info-user h1 {
+    color: var(--black);
+    font-size: 20px;
+}
+
+#emailuser p {
+    color: #706f6f;
+}
+
+#nav-list {
+    margin-top: 30px;
+}
+
+#nav-list li {
+    display: flex;
+    flex-direction: column;
+    padding-left: 3%;
+    margin: 10px;
+    width: 80%;
+}
+
+#nav-list a {
+    text-decoration: none;
+    color: #706f6f;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 20px;
+}
+
+#nav-list a:hover {
+    background-color: #c1d9ff;
+    color: var(--accent);
+    border-radius: 4px;
+}
+
+#active {
+    background-color: #c1d9ff;
+    color: var(--accent);
+    border-radius: 4px;
+}
+
+#active a {
+    color: var(--accent);
+}
+
+#nav-list i {
+    margin-right: 10px;
+}
+
+#baixo {
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+
+#rigth {
+    width: 100%;
+}
+
+#container-rigth {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#welcome-user {
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+    margin-top: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 30px;
+    padding: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+#welcome-user span {
+    font-weight: bold;
+}
+
+#baixo button {
+    padding: 15px 50px;
+    font-weight: bold;
+    color: var(--text);
+    font-size: 15px;
+    background-color: var(--accent);
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#baixo button:hover {
+    background-color: #236ee7;
+}
+
+#pesquisar {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fa-magnifying-glass {
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    margin-left: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.fa-bell {
+    color: var(--accent);
+    padding: 0px 20px;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#alert-msg {
+    position: absolute;
+    margin-left: 250px;
+    margin-bottom: 40px;
+    background-color: red;
+    color: #FFFFFF;
+    padding: 5px;
+    font-size: 15px;
+    width: 25px;
+    height: 25px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 50%;
+}
+
+#search {
+    position: relative;
+    border: 1px solid #ddd;
+    background-color: #f7f5f5;
+    border-radius: 4px;
+    padding: 13px 0px 13px 50px;
+}
+
+#metrics {
+    display: flex;
+    justify-content: center;
+    width: 95%;
+    margin-top: 50px;
+}
+
+#cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #FFFFFF;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 17px;
+    padding: 20px;
+    margin: 0px 50px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+#cards i {
+    font-size: 30px;
+    margin-right: 10px;
+}
+
+#cards p {
+    font-weight: bold;
+}
+
+#cards h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.fa-check {
+    color: #32CD32;
+}
+
+#recebido {
+    color: #32CD32;
+}
+
+.fa-clock {
+    color: #FFA500;
+}
+
+#pedentes {
+    color: #FFA500;
+}
+
+.fa-user-group {
+    color: var(--accent);
+}
+
+#new-customer {
+    color: var(--accent);
+}
+
+progress::-webkit-progress-bar {
+    background-color: #dddddd94;
+}
+
+progress::-webkit-progress-value {
+    background-color: #3B82F6;
+}
+
+#containertask {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    width: 95%;
+}
+
+#task {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    background-color: #FFFFFF;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 0px 50px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+#task h1 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+#cardstask {
+    padding: 10px;
+    background-color: #f3f0f0;
+    margin: 10px;
+    border-radius: 4px;
+}
+
+#cardstask label {
+    font-weight: bold;
+    padding: 20px;
+}
+
+#cardstask input {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+}
+
+#new-user {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    align-items: start;
+    background-color: #FFFFFF;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+#new-user h1 {
+    font-size: 25px;
+    margin: 15px 20px;
+}
+
+#user-infos {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#user-infos h1 {
+    font-size: 17px;
+    color: gray;
+}
+
+#cardsuser {
+    display: flex;
+    width: 90%;
+    margin: 0px 20px 30px 30px;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    background-color: #ddd;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#cardsuser:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+#cardsuser p {
+    font-size: 15px;
+}
+
+#userstatus {
+    color: rgb(9, 126, 9);
+    background-color: #aff8af;
+    border-radius: 100px;
+    padding: 10px;
+}
+
+#userstatusina {
+    color: rgb(126, 9, 9);
+    background-color: #f8afaf;
+    border-radius: 100px;
+    padding: 10px;
+}
+
+#userstatuslog {
+    color: rgb(126, 89, 9);
+    background-color: #f1c573;
+    border-radius: 100px;
+    padding: 10px;
+}
+
+#buttonNavbar {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    margin-top: 30px;
+}
+
+
+#buttonrigth {
+    display: none;
+    padding: 10px;
+    font-size: 30px;
+    width: 50px;
+    height: 50px;
+    margin-left: 40px;
+    border-radius: 50%;
+    text-align: center;
+    cursor: pointer;
+}
+
+#buttonrigth:hover {
+    transform: scale(1.1);
+}
+
+
+@media (max-width: 1024px) {
+    #left {
+        width: 260px;
+        min-width: 220px;
+    }
+
+    #button-action h1 {
+        font-size: 18px;
+    }
+
+    #nav-list a {
+        font-size: 15px;
+        padding: 14px 10px;
+    }
+
+    #welcome-user {
+        font-size: 22px;
+    }
+
+    #metrics {
+        align-items: center;
+        gap: 12px;
+    }
+
+    #cards {
+        padding: 14px;
+        font-size: 15px;
+        min-width: 130px;
+    }
+
+    #cards i {
+        font-size: 24px;
+    }
+
+    #containertask {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #new-user {
+        flex: unset;
+        width: 100%;
+        min-width: unset;
+    }
+
+    #task {
+        flex: unset;
+        width: 100%;
+        min-width: unset;
+        align-items: center;
+    }
+}
+
+
+
+@media (max-width: 875px) {
+
+    #left {
+        position: fixed;
+        top: 0;
+        width: 80%;
+        max-width: 300px;
+        height: 100vh;
+        z-index: 200;
+        border-radius: 0 10px 10px 0;
+        transition: left 0.3s ease;
+        overflow-y: auto;
+    }
+
+    #left.menu-open {
+        left: 0;
+    }
+
+    #buttonNavbar {
+        display: flex;
+        justify-content: flex-start;
+        align-items: start;
+        padding: 15px 0 0 15px;
+    }
+
+    #buttonrigth {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        margin-left: 0;
+    }
+
+
+    #rigth {
+        width: 100%;
+    }
+
+    #welcome-user {
+        font-size: 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 12px;
+    }
+
+    #pesquisar {
+        width: 100%;
+    }
+
+    #search {
+        width: 100%;
+    }
+
+    #alert-msg {
+        margin-left: unset;
+        right: 5px;
+        top: -10px;
+        margin-bottom: 0;
+        position: absolute;
+    }
+
+    #metrics {
+        margin-top: 25px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #cards {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 20px;
+        gap: 10px;
+    }
+
+    #cards p {
+        text-align: left;
+        flex: 1;
+    }
+
+    #cards h1 {
+        margin: 0;
+        font-size: 22px;
+    }
+
+    progress {
+        width: 80px;
+    }
+
+    #containertask {
+        flex-direction: column;
+        margin-top: 25px;
+        gap: 15px;
+    }
+
+    #new-user {
+        width: 100%;
+        min-width: unset;
+        flex: unset;
+    }
+
+    #task {
+        width: 100%;
+        min-width: unset;
+        flex: unset;
+    }
+
+    #user-infos {
+        min-width: unset;
+        width: 100%;
+    }
+
+    #user-infos h1 {
+        font-size: 13px;
+    }
+
+    #cardsuser {
+        min-width: unset;
+        width: calc(100% - 40px);
+        margin: 0 20px 15px 20px;
+        padding: 8px;
+        gap: 4px;
+    }
+
+    #cardsuser p {
+        font-size: 12px;
+    }
+
+    #userstatus,
+    #userstatusina,
+    #userstatuslog {
+        padding: 6px 8px;
+        font-size: 11px;
+    }
+
+    #task h1{
+        font-size: 20px;
+    }
+    .fa-bell {
+        margin-left: 90px;
+    }
+}
+
+
+@media (max-width: 400px) {
+    #welcome-user {
+        font-size: 14px;
+    }
+
+    #search {
+        padding: 10px 0 10px 40px;
+        font-size: 13px;
+    }
+
+    #cards h1 {
+        font-size: 18px;
+    }
+
+    #cards p {
+        font-size: 13px;
+    }
+
+    #baixo button {
+        padding: 12px 30px;
+        font-size: 13px;
+    }
+}

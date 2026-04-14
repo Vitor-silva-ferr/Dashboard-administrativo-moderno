@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Painel Administrativo</title>
+</head>
+
+<body>
+
+    <section id="wrapper">
+
+        <aside id="left">
+
+            <header id="cima">
+
+                <div id="button-action">
+                    <h1><i class="fa-solid fa-border-all"></i> Administrador</h1>
+                    <button id="recolher"><i class="fa-solid fa-bars"></i></button>
+                </div>
+
+                <div id="div-m">
+                    <div id="div-s"></div>
+                </div>
+
+                <section id="info-user">
+                    <img src="img/imagemusuario.jpg" alt="foto do usuario">
+                    <div id="emailuser">
+                        <h1>Administrativo</h1>
+                        <p>email@gmail.com</p>
+                    </div>
+                </section>
+
+                <nav>
+                    <ul id="nav-list">
+
+                        <li id="active">
+                            <a href="#"><i class="fa-solid fa-chart-pie"></i>Painel</a>
+                        </li>
+
+                        <li><a href="#"><i class="fa-solid fa-chart-line"></i>Análise</a></li>
+
+                        <li><a href="#"><i class="fa-solid fa-calendar-days"></i>Reunião</a></li>
+
+                        <li><a href="#"><i class="fa-solid fa-envelope"></i>Mensagens</a></li>
+
+                        <li><a href="#"><i class="fa-solid fa-users"></i>Usuários</a></li>
+
+                        <li><a href="#"><i class="fa-solid fa-gear"></i>Configuração</a></li>
+
+                    </ul>
+                </nav>
+
+            </header>
+
+            <div id="div-m">
+                <div id="div-s"></div>
+            </div>
+
+            <footer id="baixo">
+                <a href="#"><button>Sair da conta <i class="fa-solid fa-right-from-bracket"></i></button></a>
+            </footer>
+
+        </aside>
+
+        <div id="buttonNavbar">
+            <button id="buttonrigth"><i class="fa-solid fa-bars"></i></button>
+        </div>
+
+
+        <main id="rigth">
+
+            <div id="container-rigth">
+
+                <header id="welcome-user">
+                    <p>Seja bem vindo, <span>Fulano!</span>😊</p>
+
+                    <div id="pesquisar">
+                        <input type="search" name="search" id="search" placeholder="Pesquisar">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <i class="fa-solid fa-bell"></i>
+                        <p id="alert-msg">2</p>
+                    </div>
+                </header>
+
+
+                <section id="metrics">
+
+                    <article id="cards">
+                        <p>Pagamentos Aprovados!</p>
+                        <h1 id="recebido"><i class="fa-solid fa-check"></i>56</h1>
+                        <progress max="100" value="56" id="barr-progress"></progress>
+                    </article>
+
+                    <article id="cards">
+                        <p>Pagamentos pedentes!</p>
+                        <h1 id="pedentes"><i class="fa-regular fa-clock"></i>44</h1>
+                        <progress max="100" value="56" id="barr-progress"></progress>
+                    </article>
+
+                    <article id="cards">
+                        <p>Novos Usuários!</p>
+                        <h1 id="new-customer"><i class="fa-solid fa-user-group"></i>56</h1>
+                        <progress max="100" value="45" id="barr-progress"></progress>
+                    </article>
+
+                </section>
+
+                <section id="containertask">
+
+                    <section id="new-user">
+                        <h1>Pagamentos recentes!</h1>
+
+                        <div id="user-infos">
+                            <h1>Nome</h1>
+                            <h1>Email</h1>
+                            <h1>Forma</h1>
+                            <h1>Status</h1>
+                        </div>
+
+                        <div id="cardsuser">
+                            <p id="nameuser">Vitor Silva</p>
+                            <p id="emailuser">email@gmail.com</p>
+                            <p id="userid">Pix</p>
+                            <p id="userstatus">Aprovado!</p>
+                        </div>
+
+                        <div id="cardsuser">
+                            <p id="nameuser">Vitor Silva</p>
+                            <p id="emailuser">email@gmail.com</p>
+                            <p id="userid">Cartão</p>
+                            <p id="userstatusina">Recusado!</p>
+                        </div>
+
+                        <div id="cardsuser">
+                            <p id="nameuser">Vitor Silva</p>
+                            <p id="emailuser">email@gmail.com</p>
+                            <p id="userid">Pix</p>
+                            <p id="userstatuslog">Pendente!</p>
+                        </div>
+
+                    </section>
+
+                    <section id="task">
+                        <h1>Tarefas</h1>
+
+                        <div>
+
+                            <div id="cardstask">
+                                <input type="checkbox">
+                                <label>Tarefa 1</label>
+                            </div>
+
+                            <div id="cardstask">
+                                <input type="checkbox">
+                                <label>Tarefa 2</label>
+                            </div>
+
+                            <div id="cardstask">
+                                <input type="checkbox">
+                                <label>Tarefa 3</label>
+                            </div>
+
+                            <div id="cardstask">
+                                <input type="checkbox">
+                                <label>Tarefa 4</label>
+                            </div>
+
+                            <div id="cardstask">
+                                <input type="checkbox">
+                                <label>Tarefa 5</label>
+                            </div>
+
+                            <div id="cardstask">
+                                <input type="checkbox">
+                                <label>Tarefa 6</label>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                </section>
+
+            </div>
+        </main>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
